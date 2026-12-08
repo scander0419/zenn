@@ -3,7 +3,7 @@ title: "claude -pにFXデモ口座で自動売買させる仕組みを作った�
 emoji: "💹"
 type: "tech"
 topics: ["claudecode", "python", "fx", "mt5", "ai"]
-published: false
+published: true
 ---
 ## はじめに
 
