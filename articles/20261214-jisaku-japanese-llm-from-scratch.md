@@ -3,7 +3,7 @@ title: "【途中経過】8GBのGPUでHugging Faceなしの日本語LLMをゼロ
 emoji: "🧠"
 type: "tech"
 topics: ["llm", "pytorch", "mcp", "python", "machinelearning"]
-published: false
+published: true
 ---
 ## はじめに
 
